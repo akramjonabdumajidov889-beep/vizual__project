@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid & BEM project</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <!-- Header section -->
+     <header class="header">
+        <div class="header__logo">MyPortfolio</div>
+        <nav class="header__nav">
+            <a id="header--active" href="#" class="header__link">Home</a>
+            <a href="#" class="header__link">About</a>
+            <a href="#" class="header__link">Project</a>
+            <a href="#" class="header__link">Contact</a>
+        </nav>
+     </header>
+     <!-- /Header section -->
+
+     <!-- Main section -->
+      <main class="layout">
+        <!-- Sidebar section -->
+        <aside class="layout__sidebar sidebar">
+            <h3 class="sidebar__title sidebar__title--active">Menu</h3>
+            <ul class="sidebar__list">
+                <li class="sidebar__item">Dashboard</li>
+                <li class="sidebar__item sidebar__item--active">Projects</li>
+                <li class="sidebar__item">Settings</li>
+                <li class="sidebar__item">CSS Grid</li>
+                <li class="sidebar__item">CSS Flex-box</li>
+                <li class="sidebar__item">@Media queries</li>
+                <li class="sidebar__item">Responsive design</li>
+                
+            </ul>
+        </aside>
+        <!-- /Sidebar section -->
+
+        <!-- Content -->
+         <section class="layout__content content">
+            <h1 class="content__title">My Projects</h1>
+
+            <div class="content__grid">
+                <div class="card card--active">
+                    <h3 class="card__title">Project 1</h3>
+                    <p class="card__text">HTML, CSS Grid BEM options</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="card__title">Project 2</h3>
+                    <p class="card__text">Responsive layout</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="card__title">Project 3</h3>
+                    <p class="card__text">Clean code</p>
+                </div>
+            </div>
+         </section>
+         <!-- /Content section -->
+      </main>
+      <!-- /Main section -->
+
+      <!-- Footer section -->
+       <footer class="footer">
+        <p class="footer__text">© 2026 MyPortfolio</p>
+       </footer>
+       <!-- /Footer section -->
+</body>
+</html>
